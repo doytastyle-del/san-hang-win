@@ -1,0 +1,22 @@
+{
+  "name": "san-hang-win",
+  "version": "0.1.0",
+  "description": "Săn hàng win: máy săn Thư viện quảng cáo Facebook, TikTok, Douyin, 1688; video nhập tay và Kho video sửa bằng Claude qua PAO",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "san": "node src/chay.js",
+    "thu": "node src/chay.js --thu",
+    "bao-cao": "node src/chay.js --chi-bao-cao",
+    "xem": "node src/may-chu.js",
+    "san-tiktok": "node src/chay-tiktok.js",
+    "thu-tiktok": "node src/chay-tiktok.js --thu",
+    "san-douyin": "node src/chay-douyin.js",
+    "thu-douyin": "node src/chay-douyin.js --thu",
+    "san-1688": "node src/chay-1688.js",
+    "thu-1688": "node src/chay-1688.js --thu"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0"
+  }
+}
